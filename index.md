@@ -3,7 +3,6 @@ title: Stephen Koi Above | Engineering & Innovation
 ---
 
 # Hello, I'm ABOVE👋
-
 ### Engineering student. Aspiring innovator.
 
 I'm an Electrical/Electronic Engineering student at KNUST, Ghana, fascinated by the possibilities of technology and its power to solve real-world problems.
@@ -20,6 +19,10 @@ I'm an Electrical/Electronic Engineering student at KNUST, Ghana, fascinated by 
 Currently exploring intelligent robotics, with a focus on developing a mobile search-and-rescue system.
 
 I believe in learning by doing, questioning limitations and turning ambitious ideas into reality.
+
+
+
+
 
 ---
 
